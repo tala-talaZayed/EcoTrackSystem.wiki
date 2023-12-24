@@ -49,13 +49,13 @@
 ```ruby
 {
    "success" : 0 ,
-   "message" : "Duplicate SampleId ! "
+   "message" : "Duplicate SampleId !"
 }
 ```
 ```ruby
 {
    "success" : 0 ,
-   "message" : "The threshold not found due to userId and dataid ! "
+   "message" : "The threshold not found due to userId and dataid !"
 }
 ```
 ```ruby
