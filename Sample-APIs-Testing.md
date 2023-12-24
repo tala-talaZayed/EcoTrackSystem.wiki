@@ -58,4 +58,21 @@
    "message" : "The threshold not found due to userId and dataid ! "
 }
 ```
-
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
+```ruby
+{
+    "success": 1,
+    "message": "You are logged out! Please login."
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
