@@ -1,20 +1,20 @@
-#Overview
+# Overview
 
-#Technologies Used
+# Technologies Used
 
-#RESTAPI principle as architectural style
+# RESTAPI principle as architectural style
 
-#Project Structure
+# Project Structure
 
-#API Documentation
+# API Documentation
 
-#Database Schema
+# Database Schema
 
-#Security
+# Security
 
-#How to run the project in your PC
+# How to run the project in your PC
 
-#Documentation and Testing
+# Documentation and Testing
 
-#Conclusion
+# Conclusion
 
