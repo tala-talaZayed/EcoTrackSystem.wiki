@@ -24,7 +24,7 @@
         "message": "", 
         "protocol41": true, 
         "changedRows": 0 
-    } 
+    } ,
     "message": "added successfully! "
 }
 ```
@@ -40,7 +40,7 @@
         "message": "", 
         "protocol41": true, 
         "changedRows": 0 
-    } 
+    } ,
     "message": "added successfully! ",
     "Notification" :"The threshold exceeded !"
 }
