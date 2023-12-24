@@ -188,11 +188,12 @@ information and handles duplicate entry errors gracefully.
     "message": "There are no users with this UserName!" 
 } 
 ```
+```ruby
 {
     "success": 0,
     "message": "Invalid Token !!"
 }
-
+```
 # Get users with similar location
 * **URL:** `GET` http://localhost:3000/API/users/Location/LocationExample1
 * **Description:** This retrieves users with a similar location to the location in URL (LocationExample1). It interacts with a database to fetch users based on the provided location. The method returns the user information in a JSON format, excluding the password.
