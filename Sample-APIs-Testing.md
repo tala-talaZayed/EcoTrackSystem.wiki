@@ -11,4 +11,51 @@
    "Soruce":"Sensor"
 }
 ```
+* **Successfull Responses:**
+```ruby
+{ 
+    "success": 1, 
+    "data": { 
+        "fieldCount": 0, 
+        "affectedRows": 1, 
+        "inserted": 0, 
+        "serverStatus": 2, 
+        "warningCount": 2, 
+        "message": "", 
+        "protocol41": true, 
+        "changedRows": 0 
+    } 
+    "message": "added successfully! "
+}
+```
+```ruby
+{ 
+    "success": 1, 
+    "data": { 
+        "fieldCount": 0, 
+        "affectedRows": 1, 
+        "inserted": 0, 
+        "serverStatus": 2, 
+        "warningCount": 2, 
+        "message": "", 
+        "protocol41": true, 
+        "changedRows": 0 
+    } 
+    "message": "added successfully! ",
+    "Notification" :"The threshold exceeded !"
+}
+```
+**Failed Response Example:** 
+```ruby
+{
+   "success" : 0 ,
+   "message" : "Duplicate SampleId ! "
+}
+```
+```ruby
+{
+   "success" : 0 ,
+   "message" : "The threshold not found due to userId and dataid ! "
+}
+```
 
