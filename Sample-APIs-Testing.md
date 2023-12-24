@@ -70,9 +70,3 @@
     "message": "You are logged out! Please login."
 }
 ```
-```ruby
-{
-    "success": 0,
-    "message": "Invalid Token !!"
-}
-```
