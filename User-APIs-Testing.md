@@ -14,7 +14,7 @@ information and handles duplicate entry errors gracefully.
     "Socre":"1" 
 }
 ```
-* **Successful Response:** 
+* **Successful Response Exzample:** 
 ```ruby
 { 
     "success": 1, 
@@ -30,13 +30,12 @@ information and handles duplicate entry errors gracefully.
     } 
 }
 ```
-* **failed response: **
+* **Failed Response Examples: **
 ```ruby
 { 
     "success": 0, 
     "message": "Database connection error!" 
 } 
-or duplicate id or email
 { 
     "success": 0, 
     "message": "Duplicate email or user id!" 
