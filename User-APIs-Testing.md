@@ -1,5 +1,2 @@
 # User Regestration
-* URL : 
-***
-
-
+* URL : Post http://localhost:3000/API/users/
