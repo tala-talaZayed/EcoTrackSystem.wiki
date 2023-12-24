@@ -135,7 +135,7 @@ information and handles duplicate entry errors gracefully.
 } 
 ```
 * **Failed Response Examples:**
-    * **update request for logged out user** 
+    * update request for logged out user 
     * Invalid Token in bearer token box in postman
 ```ruby
 { 
