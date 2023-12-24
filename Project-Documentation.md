@@ -22,7 +22,8 @@ Our project is built on a RESTful API, aligning with the principles of Represent
 # Database Schema
 
 # Security
-**User Authentication:** authorization method to generate a token for each logged in user and check if the bearer token in postman is equal to it or no if the token invalid the response of any request is 
+**User Authentication:** All endpoints require login and then tokenValidation.js
+ file will generate a token for each logged in user and check if the bearer token in postman is equal to it or no if the token invalid the response of any request is 
 ```ruby
 {
     "success": 0,
