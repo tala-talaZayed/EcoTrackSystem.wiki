@@ -60,7 +60,7 @@ information and handles duplicate entry errors gracefully.
     "message": "not found" 
 } 
 ```
-     * Delete request when logged out  
+      * Delete request when logged out  
 ```ruby
 { 
     "success": 0, 
