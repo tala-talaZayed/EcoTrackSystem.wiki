@@ -30,7 +30,7 @@ information and handles duplicate entry errors gracefully.
     } 
 }
 ```
-* **Failed Response Examples: **
+* **Failed Response Examples:**
 ```ruby
 { 
     "success": 0, 
