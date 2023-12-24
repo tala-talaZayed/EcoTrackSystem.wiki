@@ -7,13 +7,28 @@
 # Using RESTAPI principle as architectural style
 Our project is built on a RESTful API, aligning with the principles of Representational State Transfer (REST). This architectural pattern supports CRUD operations. It is based on the HTTP protocol, fundamental to global web communication, adds to its RESTful APIs utilize standard HTTP methods—GET, POST, PUT, DELETE—to execute diverse operations on resources. A notable advantage is the clear separation from frontend design. This separation facilitates independent work on backend and frontend components, allowing for efficient collaboration, regardless of the team's size. Moreover, the syntax integrates smoothly with Node.js, making it particularly convenient. The API returns responses in JSON format, which is easily managed and parsed within the Node.js environment.
 # Project Structure
+**users folder:** Contains API endpoints for managing users. It includes creating new user, updating current logged in user, deleting current logged in use, login, logout, getting users by similar location for current logged in user. The endpoints are implemented in the `user.controler.js` file and the queries in `user.service.js` file and the routers in `user.router.js`
+**Authentication folder:** Contains autherization method to generate a token for each loggedin user and check if the bearer token in postman is equal to it or no.
+**data folder:**
+
+**sample folder:**
+
+**Report folder:**
+
+**Interests folder:**
 
 # API Documentation
 
 # Database Schema
 
 # Security
-
+**User Authentication:** authorization method to generate a token for each logged in user and check if the bearer token in postman is equal to it or no if the token invalid the response of any request is 
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
 # How to run the project in your PC
 
 # Documentation and Testing
