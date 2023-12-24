@@ -1,6 +1,5 @@
 # Overview
 # Technologies Used
-* Express.js: (Backend web framework )A lightweight and flexible Node.js web application framework for handling HTTP requests and building APIs.
 * MySQL: open-source relational database management system.
 * Postman: API testing tool.
 * VS code: A Source-code editor. 
