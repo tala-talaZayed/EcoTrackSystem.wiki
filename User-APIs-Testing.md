@@ -54,13 +54,13 @@ information and handles duplicate entry errors gracefully.
 ```
 * **failed Response Examples:**
      * Duplicate delete request  
+     * Delete request for logged out user 
 ```ruby
 {
     "success": 0, 
     "message": "not found" 
 } 
 ```
-     * Delete request for logged out user 
 ```ruby
 { 
     "success": 0, 
