@@ -25,7 +25,7 @@ Our project is built on a RESTful API, aligning with the principles of Represent
 
 `Report folder:`
 
-`**Interests folder:**`
+`Interests folder:`
 
 # API Documentation
 
