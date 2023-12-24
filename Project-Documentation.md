@@ -31,7 +31,7 @@ Our project is built on a RESTful API, aligning with the principles of Represent
 * Install Postman on your local machine if you haven't already.
 * Import the Postman collection file provided in the repository.
 * You will find a list of API endpoints with their respective documentation, including request formats and response structures.
-# Database Schema
+# Database
 
 # Security
 **User Authentication:** All endpoints require login and then tokenValidation.js
