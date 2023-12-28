@@ -77,7 +77,7 @@
     "message": "You are logged out !"
 }
 ```
-# Add New Data
+# Add New Data Interest
 * **URL:** `POST ` http://localhost:3000/EcoSystem/User/Intrests/
 * **Description:** This is responsible for adding new data Interest for the currently logged-in user. The user sends in the request body the data id he wants to add to its interests and the Threshold value he wants. 
 * **Request Body Example**:
@@ -117,6 +117,77 @@
 {
     "success": 0,
     "message": "An error occurred! This Interest has not been inserted!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "You are logged out !"
+}
+```
+# Update Specific Data Threshold for Current User
+* **URL:** `PATCH ` http://localhost:3000/EcoSystem/User/Intrests/
+* **Description:** This is responsible for updating a specific data Interest Threshold value. The user sends in the request body the data interest's ID and the new threshold value.
+* **Request Body Example**:
+```ruby
+{
+    "dataId":1000,
+    "Threshold": 60
+}
+```
+* **Successful Response Example:** 
+```ruby
+{
+    "success": 1,
+    "message": "Updated Successfully!"
+}
+```
+* **Failed Response Example:**
+    * Invalid Token in bearer token box in Postman
+    * The user has NO Interest in the Data provided
+    * logged out user 
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "Can't find this data interests!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "You are logged out !"
+}
+```
+# Delete Data Interest
+* **URL:** `DELETE ` http://localhost:3000/EcoSystem/User/Intrests/dataIdExample
+* **Description:** This is responsible for removing a data from the currently logged-in user Interests so the user sends the data ID he wants to remove in the request URL.
+* **Successful Response Example:** 
+```ruby
+{
+    "success": 1,
+    "message": "Deleted Successfully!"
+}
+```
+* **Failed Response Example:**
+    * Invalid Token in bearer token box in Postman
+    * The user has NO Interest in the Data provided
+    * logged out user 
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "This Interest not found!"
 }
 ```
 ```ruby
