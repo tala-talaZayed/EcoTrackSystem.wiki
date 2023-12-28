@@ -7,3 +7,5 @@ Welcome to the EcoTrackSystem wiki!
 [Sample API Testing](https://github.com/tala-talaZayed/EcoTrackSystem/wiki/Sample-APIs-Testing)
 
 [Data APIs Testing](https://github.com/tala-talaZayed/EcoTrackSystem/wiki/Data-APIs-Testing)
+
+[Interests(UserData) APIs Testing](https://github.com/tala-talaZayed/EcoTrackSystem/wiki/Interests-(UserData)-APIs-Testing)
