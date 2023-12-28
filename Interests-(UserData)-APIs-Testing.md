@@ -77,3 +77,51 @@
     "message": "You are logged out !"
 }
 ```
+# Add New Data
+* **URL:** `POST ` http://localhost:3000/EcoSystem/User/Intrests/
+* **Description:** This is responsible for adding new data Interest for the currently logged-in user. The user sends in the request body the data id he wants to add to its interests and the Threshold value he wants. 
+* **Request Body Example**:
+```ruby
+{
+    "dataId":1000,
+    "threshold":50
+}
+```
+* **Successful Response Example:** 
+```ruby
+{
+    "success": 1,
+    "data": {
+        "fieldCount": 0,
+        "affectedRows": 1,
+        "insertId": 0,
+        "serverStatus": 2,
+        "warningCount": 0,
+        "message": "",
+        "protocol41": true,
+        "changedRows": 0
+    }
+}
+```
+* **Failed Response Example:**
+    * Invalid Token in bearer token box in Postman
+    * Connection error
+    * logged out user 
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "An error occurred! This Interest has not been inserted!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "You are logged out !"
+}
+```
