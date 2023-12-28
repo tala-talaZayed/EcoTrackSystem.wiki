@@ -12,19 +12,23 @@
 # Using RESTAPI principle as architectural style
 Our project is built on a RESTful API, aligning with the principles of Representational State Transfer (REST). This architectural pattern supports CRUD operations. It is based on the HTTP protocol, fundamental to global web communication, adds to its RESTful APIs utilize standard HTTP methods—GET, POST, PUT, DELETE—to execute diverse operations on resources. A notable advantage is the clear separation from frontend design. This separation facilitates independent work on backend and frontend components, allowing for efficient collaboration, regardless of the team's size. Moreover, the syntax integrates smoothly with Node.js, making it particularly convenient. The API returns responses in JSON format, which is easily managed and parsed within the Node.js environment.
 # Project Structure
-`**Authentication folder:**` Contains autherization method to generate a token for each loggedin user and check if the bearer token in postman is equal to it or no.
+`Authentication folder:` Contains autherization method to generate a token for each loggedin user and check if the bearer token in postman is equal to it or no.
 
 `DB folder:` establishes a MySQL database connection pool for the ecotracksystem database on localhost utilizing the createPool function from the "mysql" library.
 
 `users folder:` Contains API endpoints for managing users. It includes creating new user, updating current logged in user, deleting current logged in use, login, logout, getting users by similar location for current logged in user. The endpoints are implemented in the `user.controler.js` file and the queries in `user.service.js` file and the routers in `user.router.js`
 
-`data folder:` 
+`data folder:` Contains API endpoints for managing the Data Types supported in this system. It includes features such as adding new data, updating, and deleting existing ones. Admin authorization is required for these actions, while other features for retrieving data do not need specific authorization.
 
 `sample folder:`
 
-`Report folder:`
+`Report folder:` Contains API endpoints for reporting environmental issues. It includes features that enables the user to submit a new report, modify an already submitted one, or even delete it. The Admin only can review the submitted ones.
 
-`Interests folder:`
+`userData folder:` Contains API endpoints for handling the Interest relationship between the user and the data. It includes features that enable the user to retrieve his interest, add new data to his interest, and update or delete an existing one.
+
+`Sensor folder:` Contains API endpoints for managing the Sensor introduced by the system which can be used for collecting the sample data. it includes features that enable the user to retrieve the sensors in the system. In addition, other features that require Admin authorization, like adding a new sensor and updating or deleting an existing one.
+ 
+
 
 # API Documentation
 * Install Postman on your local machine if you haven't already.
