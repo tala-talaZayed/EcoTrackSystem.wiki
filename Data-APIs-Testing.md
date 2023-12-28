@@ -1,5 +1,5 @@
 # Get All Data 
-* **URL:** `POST ` http://localhost:3000/EcoSystem/data/
+* **URL:** `GET ` http://localhost:3000/EcoSystem/data/
 * **Description:** This is responsible for retrieving all the data types in the system, their id, name, group name and the sensor Id can be used to collect samples for this data. 
 * **Successful Response Example:** 
 ```ruby
@@ -29,7 +29,7 @@
 }
 ```
 # Get Data By Group Name
-* **URL:** `POST ` http://localhost:3000/EcoSystem/data/Group/groupnameExmple
+* **URL:** `GET ` http://localhost:3000/EcoSystem/data/Group/groupnameExmple
 * **Description:** This is responsible for retrieving all the data under a specific data group. The user will send the Data Group he wants in the request URL and will get a response with all the data types belonging to that group.
 * **Successful Response Example:** 
 ```ruby
@@ -47,7 +47,7 @@
 }
 }
 ```
-* **Failed Response Example:**
+* **Failed Response Examples:**
     * Invalid Token in bearer token box in Postman
     * Wrong Data group name
 ```ruby
@@ -63,7 +63,7 @@
 }
 ```
 # Get Data by Data Name
-* **URL:** `POST ` http://localhost:3000/EcoSystem/data/Name/datanameExample
+* **URL:** `GET  ` http://localhost:3000/EcoSystem/data/Name/datanameExample
 * **Description:** This is responsible for retrieving the information about the provided data name. The information contains the data id, group name and Sensor name can be used to collect samples for this data. The user must send the Data name he wants to get information about in the request URL. 
 * **Successful Response Example:** 
 ```ruby
@@ -78,7 +78,7 @@
     ]
 }
 ```
-* **Failed Response Example:**
+* **Failed Response Examples:**
     * Invalid Token in bearer token box in Postman
     * Wrong Data name
 ```ruby
@@ -94,7 +94,7 @@
 }
 ```
 # Get Data by Data Id
-* **URL:** `POST ` http://localhost:3000/EcoSystem/data/idExample
+* **URL:** `GET  ` http://localhost:3000/EcoSystem/data/idExample
 * **Description:** This is responsible for retrieving the information about the provided data ID. The information contains the data name, group name, and Sensor name can be used to collect samples for this data. The user must send the Data Id he wants to get information about in the request URL. 
 * **Successful Response Example:** 
 ```ruby
@@ -109,7 +109,7 @@
     ]
 }
 ```
-* **Failed Response Example:**
+* **Failed Response Examples:**
     * Invalid Token in bearer token box in Postman
     * Wrong Data ID
 ```ruby
@@ -125,7 +125,7 @@
 }
 ```
 # Get Data by Sensor Id
-* **URL:** `POST ` http://localhost:3000/EcoSystem/data/Sensor/sensorIdExample
+* **URL:** `GET ` http://localhost:3000/EcoSystem/data/Sensor/sensorIdExample
 * **Description:** This is responsible for retrieving all the data that can use this sensor to collect sample data. The information for each data contains the data id, name, and group name. In addition to the provided Sensor name. The user must send the SensorId he wants in the request URL. 
 * **Successful Response Example:** 
 ```ruby
@@ -154,5 +154,54 @@
 {
     "success": 0,
     "message": "There is no such Data with this ID in the system !"
+}
+```
+# Add New Data
+* **URL:** `POST ` http://localhost:3000/EcoSystem/data/
+* **Description:** This is responsible for adding new data type to the system. The admins have the authorization to do this. In the request body the admin provides the information about the new data type.
+* **Request Body Example**:
+```ruby
+{
+    "DataGroup":"Wind Information",
+    "DataName":"wind direction",
+    "SensorId":1
+}
+```
+* **Successful Response Example:** 
+```ruby
+{
+    "success": 1,
+    "data": {
+        "fieldCount": 0,
+        "affectedRows": 1,
+        "insertId": 1013,
+        "serverStatus": 2,
+        "warningCount": 0,
+        "message": "",
+        "protocol41": true,
+        "changedRows": 0
+    }
+}
+```
+* **Failed Response Example:**
+    * Invalid Token in bearer token box in Postman
+    * Database connection error
+    * Authorization problem.
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "database connection error !"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "Unauthorized. Only admins can access this resource."
 }
 ```
