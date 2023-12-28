@@ -285,3 +285,99 @@
     "message": "not found"
 }
 ```
+# Delete Data By Id
+* **URL:** `DELETE ` http://localhost:3000/EcoSystem/data/dataIdExample
+* **Description:** This is responsible for deleting a data type from the system. The admins have the authorization to do this so in the request URL the admin must send the data Id he wants to delete.
+* **Successful Response Example:** 
+```ruby
+{
+    "success": 1,
+    "message": "deleted!"
+}
+```
+* **Failed Response Example:**
+    * Invalid Token in bearer token box in Postman
+    * Authorization problem
+    * Wrong Data Id
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "Unauthorized. Only admins can access this resource."
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "not found"
+}
+```
+# Delete Data By its Name
+* **URL:** `DELETE ` http://localhost:3000/EcoSystem/data/Name/datanameExample
+* **Description:** This is responsible for deleting a data type from the system. The admins have the authorization to do this so in the request URL the admin must send the data id he wants to delete.
+* **Successful Response Example:** 
+```ruby
+{
+    "success": 1,
+    "message": "deleted!"
+}
+```
+* **Failed Response Example:**
+    * Invalid Token in bearer token box in Postman
+    * Authorization problem
+    * Wrong Data Id
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "Unauthorized. Only admins can access this resource."
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "not found"
+}
+```
+# Delete Data By Group Name
+* **URL:** `DELETE ` http://localhost:3000/EcoSystem/data/Group/dataGroupExample
+* **Description:** This is responsible for deleting a data group and all its sub types from the system. The admins have the authorization to do this so in the request URL the admin must send the data group name he wants to delete.
+* **Successful Response Example:** 
+```ruby
+{
+    "success": 1,
+    "message": "deleted!"
+}
+```
+* **Failed Response Example:**
+    * Invalid Token in bearer token box in Postman
+    * Authorization problem
+    * Wrong Data Id
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "Unauthorized. Only admins can access this resource."
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "not found"
+}
+```
