@@ -24,7 +24,7 @@ Our project is built on a RESTful API, aligning with the principles of Represent
 
 `data folder:` Contains API endpoints for managing the Data Types supported in this system. It includes features such as adding new data, updating, and deleting existing ones. Admin authorization is required for these actions, while other features for retrieving data do not need specific authorization.
 
-`sample folder:`
+`sample folder:` Manages API endpoints related to environmental samples within the EcoTrackSystem. This module allows users to perform various operations on samples, including creating new samples, deleting existing samples by ID, and retrieving samples based on different parameters like DataID, UserID, and source. Additionally, the system compares sample values with predefined thresholds, and if exceeded, a notification is added to the response. The successful responses include details about the affected rows and server status. In case of errors, the system handles scenarios like duplicate SampleID, missing threshold data, invalid tokens, or logged-out users, providing appropriate error messages for each situation. This structure ensures efficient sample management while maintaining security and integrity in the EcoTrackSystem.
 
 `Report folder:` Contains API endpoints for reporting environmental issues. It includes features that enables the user to submit a new report, modify an already submitted one, or even delete it. The Admin only can review the submitted ones.
 
