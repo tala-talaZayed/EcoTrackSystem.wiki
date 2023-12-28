@@ -35,6 +35,25 @@ Our project is built on a RESTful API, aligning with the principles of Represent
 * Import the Postman collection file provided in the repository.
 * You will find a list of API endpoints with their respective documentation, including request formats and response structures.
 # Database
+The API utilizes the database schema outlined in ecotracksystem.sql in the database folder, which defines the following models:
+* User
+* EcoData
+* Sample
+* Sensor
+* Reports
+
+The relationships between these models are as follows:
+* Many users can be interested in many data.
+* Each User can submit one or many reports. 
+* One Sensor can be used to collect samples for many data types.
+* Each Sample data must belong to one Data type.
+* Each Sample data must be inserted by one user.
+
+
+
+
+
+
 
 # Security
 **User Authentication:** All endpoints require login and then tokenValidation.js
