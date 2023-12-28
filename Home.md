@@ -11,3 +11,5 @@ Welcome to the EcoTrackSystem wiki!
 [Interests(UserData) APIs Testing](https://github.com/tala-talaZayed/EcoTrackSystem/wiki/Interests-(UserData)-APIs-Testing)
 
 [Reports APIs Testing](https://github.com/tala-talaZayed/EcoTrackSystem/wiki/Reports-APIs-Testing)
+
+[Sensor APIs Testing](https://github.com/tala-talaZayed/EcoTrackSystem/wiki/Sensor-APIs-Testing)
