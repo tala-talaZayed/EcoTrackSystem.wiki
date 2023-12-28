@@ -205,3 +205,83 @@
     "message": "Unauthorized. Only admins can access this resource."
 }
 ```
+# Update Data By its Name
+* **URL:** `PATCH ` http://localhost:3000/EcoSystem/data/Name/datanameExample
+* **Description:** This is responsible for updating data information. The admins have the authorization to do this. In the request URL the admin must send the data name he wants to update, and in the request body he provides the new information.
+* **Request Body Example**:
+```ruby
+{
+    "DataName":"newDataname",
+    "DataGroup": "newDataGroup",
+    "SensorId" : 2
+}
+```
+* **Successful Response Example:** 
+```ruby
+{
+    "success": 1,
+    "message": "updated!"
+}
+```
+* **Failed Response Example:**
+    * Invalid Token in bearer token box in Postman
+    * Authorization problem
+    * Wrong Data Name
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "Unauthorized. Only admins can access this resource."
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "not found"
+}
+```
+# Update Data By its Id
+* **URL:** `PATCH ` http://localhost:3000/EcoSystem/data/dataIdExample
+* **Description:** This is responsible for updating data information. The admins have the authorization to do this. In the request URL the admin must send the data Id he wants to update, and in the request body he provides the new information.
+* **Request Body Example**:
+```ruby
+{
+    "DataName":"newDataname",
+    "DataGroup": "newDataGroup",
+    "SensorId" : 2
+}
+```
+* **Successful Response Example:** 
+```ruby
+{
+    "success": 1,
+    "message": "updated!"
+}
+```
+* **Failed Response Example:**
+    * Invalid Token in bearer token box in Postman
+    * Authorization problem
+    * Wrong Data Name
+```ruby
+{
+    "success": 0,
+    "message": "Invalid Token !!"
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "Unauthorized. Only admins can access this resource."
+}
+```
+```ruby
+{
+    "success": 0,
+    "message": "not found"
+}
+```
