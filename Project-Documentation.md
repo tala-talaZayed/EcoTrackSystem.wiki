@@ -41,6 +41,15 @@ Our project is built on a RESTful API, aligning with the principles of Represent
     "message": "Invalid Token !!"
 }
 ```
+**User Authorization:** Access to certain API endpoints is restricted based on user roles and permissions, ensuring that only authorized users can perform sensitive operations.
+Some APIs will check the ISAdmin column in the current logged-in user and if it is False then the access will be denied to that request. The response will be like this:
+```ruby
+{
+    "success": 0,
+    "message": "Unauthorized. Only admins can access this resource."
+}
+```
+
 # How to run the project in your PC
 
 # Documentation and Testing
