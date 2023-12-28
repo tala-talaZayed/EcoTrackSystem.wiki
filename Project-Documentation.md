@@ -49,12 +49,6 @@ The relationships between these models are as follows:
 * Each Sample data must belong to one Data type.
 * Each Sample data must be inserted by one user.
 
-
-
-
-
-
-
 # Security
 **User Authentication:** All endpoints require login and then tokenValidation.js
  file will generate a token for each logged in user and check if the bearer token in postman is equal to it or no if the token invalid the response of any request is 
@@ -74,8 +68,33 @@ Some APIs will check the ISAdmin column in the current logged-in user and if it 
 ```
 
 # How to run the project in your PC
+* Download all the IDEs you need: the visual code (VScode), MySQL Server, MySQL WorkBench and Postman.
+* Clone the [EcoTrackSystem project in your VScode IDE.
+* In the app.js update the port number on which your Express.js application will listen for incoming HTTP requests, or you can use the 3000 we used.
+```ruby
+app.listen(3000, ()=>{
+    console.log("hello");
+}
+```
+* Download and Import ecotracksystem.sql database file provided in the database folder in your MySQL WorkBench.
+* Update the database connection information in the database.js file located in the DB folder to goes with your information, such as your host, user, password, etc.
+```ruby
+const pool = createPool({
+  host: "localhost",
+  user:"root",
+  password : "", 
+  database : "ecotracksystem",
+  connectionLimit:10,
+  port : 3306
+});
+```
+* Install the required libraries by typing this command in your terminal:
+
+``` npm i ``` : This command is used to install all the dependencies listed in the package.json file. It downloads and installs the required packages from the npm registry into the node_modules directory.
+* Run the project by typing node app.js in your terminal.
 
 # Documentation and Testing
+
 
 # Conclusion
 
